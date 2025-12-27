@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Административная панель - BestGames</title>
+    <link rel="stylesheet" href="styles/admin.css">
+</head>
+<body class="theme-dark">
+    
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <img src="/images/icons/logo.svg" alt="">
+                    <span class="header__logo-text">BestGames</span>
+                </a>
+
+                <!-- Навигация десктоп -->
+                <nav class="nav nav--desktop">
+                    <a href="index.html#search" class="nav__link">Поиск</a>
+                    <a href="login.html" class="nav__link">Войти</a>
+                    <a href="profile.html" class="nav__link">Личный кабинет</a>
+                    <a href="catalog.html" class="nav__link">Каталог игр</a>
+                </nav>
+
+                <!-- Кнопка бургер-меню -->
+                <button class="burger" id="burgerBtn">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Административная панель -->
+    <main class="admin">
+        <div class="container">
+            <h1 class="admin__title">Административная панель</h1>
+
+            <div class="admin-form">
+                <h2 class="admin-form__title">Добавление новой игры</h2>
+                <form action="#" method="POST" enctype="multipart/form-data">
+                    
+                    <div class="form-group">
+                        <label for="game-name" class="form-group__label">Название игры *</label>
+                        <input 
+                            type="text" 
+                            id="game-name" 
+                            name="game-name" 
+                            class="form-group__input" 
+                            required
+                            placeholder="Введите название игры"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="game-genre" class="form-group__label">Жанр *</label>
+                        <select 
+                            id="game-genre" 
+                            name="game-genre" 
+                            class="form-group__input" 
+                            required
+                        >
+                            <option value="">Выберите жанр</option>
+                            <option value="action">Экшен</option>
+                            <option value="rpg">РПГ</option>
+                            <option value="shooter">Шутер</option>
+                            <option value="strategy">Стратегия</option>
+                            <option value="moba">MOBA</option>
+                            <option value="simulator">Симулятор</option>
+                            <option value="sandbox">Песочница</option>
+                            <option value="racing">Гонки</option>
+                            <option value="sport">Спорт</option>
+                            <option value="adventure">Приключения</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="game-image" class="form-group__label">Изображение *</label>
+                        <input 
+                            type="file" 
+                            id="game-image" 
+                            name="game-image" 
+                            class="form-group__input" 
+                            accept="image/*"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="game-developer" class="form-group__label">Компания-разработчик *</label>
+                        <input 
+                            type="text" 
+                            id="game-developer" 
+                            name="game-developer" 
+                            class="form-group__input" 
+                            required
+                            placeholder="Введите название компании"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="game-description" class="form-group__label">Описание *</label>
+                        <textarea 
+                            id="game-description" 
+                            name="game-description" 
+                            class="form-group__input" 
+                            rows="6"
+                            required
+                            placeholder="Введите описание игры..."
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="game-price" class="form-group__label">Стоимость (₽) *</label>
+                        <input 
+                            type="number" 
+                            id="game-price" 
+                            name="game-price" 
+                            class="form-group__input" 
+                            min="0"
+                            step="1"
+                            required
+                            placeholder="0"
+                        >
+                        <small style="color: var(--text-secondary); margin-top: 5px; display: block;">
+                            Введите 0 для бесплатных игр
+                        </small>
+                    </div>
+
+                    <button type="submit" class="btn btn--primary form__submit">Добавить игру</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Контакты -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <p class="footer__text">Телефон: 8-800-999-55-99</p>
+                    <p class="footer__text">E-mail: best@games.ru</p>
+                </div>
+
+                <!-- Информация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Информация</h3>
+                    <a href="#" class="footer__link">Клиентам</a>
+                    <a href="#" class="footer__link">Партнерам</a>
+                    <a href="#" class="footer__link">О нас</a>
+                    <a href="#" class="footer__link">Контакты</a>
+                </div>
+
+                <!-- Навигация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация по сайту</h3>
+                    <a href="index.html" class="footer__link">Главная</a>
+                    <a href="register.html" class="footer__link">Регистрация</a>
+                    <a href="login.html" class="footer__link">Авторизация</a>
+                    <a href="profile.html" class="footer__link">Личный кабинет</a>
+                    <a href="index.html#search" class="footer__link">Поиск</a>
+                </div>
+            </div>
+            <div class="footer__copyright">
+                <p>&copy; 2025 BestGames. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

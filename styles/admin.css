@@ -1,0 +1,29 @@
+@import url('default.css');
+@import url('header.css');
+@import url('footer.css');
+
+.admin {
+    padding: 60px 0;
+    min-height: calc(100vh - 80px);
+}
+
+.admin__title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+
+.admin-form {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--card-bg);
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.admin-form__title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+

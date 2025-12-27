@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - BestGames</title>
+    <link rel="stylesheet" href="styles/auth_form.css">
+</head>
+<body class="theme-dark">
+    
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <img src="/images/icons/logo.svg" alt="">
+                    <span class="header__logo-text">BestGames</span>
+                </a>
+
+                <!-- Навигация десктоп -->
+                <nav class="nav nav--desktop">
+                    <a href="index.html#search" class="nav__link">Поиск</a>
+                    <a href="login.html" class="nav__link">Войти</a>
+                    <a href="profile.html" class="nav__link">Личный кабинет</a>
+                    <a href="catalog.html" class="nav__link">Каталог игр</a>
+                </nav>
+
+                <!-- Кнопка бургер-меню -->
+                <button class="burger" id="burgerBtn">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Форма регистрации -->
+    <main class="form-container">
+        <div class="form-card">
+            <h1 class="form-card__title">Регистрация</h1>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="email" class="form-group__label">E-mail *</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        class="form-group__input" 
+                        required
+                        placeholder="example@mail.ru"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="lastname" class="form-group__label">Фамилия *</label>
+                    <input 
+                        type="text" 
+                        id="lastname" 
+                        name="lastname" 
+                        class="form-group__input" 
+                        required
+                        placeholder="Иванов"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="firstname" class="form-group__label">Имя *</label>
+                    <input 
+                        type="text" 
+                        id="firstname" 
+                        name="firstname" 
+                        class="form-group__input" 
+                        required
+                        placeholder="Иван"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="birthdate" class="form-group__label">Дата рождения *</label>
+                    <input 
+                        type="date" 
+                        id="birthdate" 
+                        name="birthdate" 
+                        class="form-group__input" 
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone" class="form-group__label">Номер телефона *</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        class="form-group__input" 
+                        required
+                        placeholder="+7 (999) 123-45-67"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password" class="form-group__label">Пароль *</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        class="form-group__input" 
+                        required
+                        placeholder="Минимум 6 символов"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password-repeat" class="form-group__label">Повтор пароля *</label>
+                    <input 
+                        type="password" 
+                        id="password-repeat" 
+                        name="password-repeat" 
+                        class="form-group__input" 
+                        required
+                        placeholder="Повторите пароль"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <div class="form-group__checkbox">
+                        <input 
+                            type="checkbox" 
+                            id="consent" 
+                            name="consent" 
+                            required
+                        >
+                        <label for="consent">
+                            Я согласен на обработку персональных данных *
+                        </label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary form__submit">
+                    Зарегистрироваться
+                </button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Контакты -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <p class="footer__text">Телефон: 8-800-999-55-99</p>
+                    <p class="footer__text">E-mail: best@games.ru</p>
+                </div>
+
+                <!-- Информация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Информация</h3>
+                    <a href="#" class="footer__link">Клиентам</a>
+                    <a href="#" class="footer__link">Партнерам</a>
+                    <a href="#" class="footer__link">О нас</a>
+                    <a href="#" class="footer__link">Контакты</a>
+                </div>
+
+                <!-- Навигация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация по сайту</h3>
+                    <a href="index.html" class="footer__link">Главная</a>
+                    <a href="register.html" class="footer__link">Регистрация</a>
+                    <a href="login.html" class="footer__link">Авторизация</a>
+                    <a href="profile.html" class="footer__link">Личный кабинет</a>
+                    <a href="index.html#search" class="footer__link">Поиск</a>
+                </div>
+            </div>
+            <div class="footer__copyright">
+                <p>&copy; 2025 BestGames. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

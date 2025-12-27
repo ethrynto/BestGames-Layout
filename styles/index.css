@@ -1,0 +1,140 @@
+@import url('default.css');
+@import url('header.css');
+@import url('footer.css');
+@import url('swiper.css');
+
+/* Секция поиска */
+.search {
+    padding: 60px 0;
+    background-color: var(--bg-secondary);
+}
+
+.search__form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.search__input {
+    padding: 15px 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 8px;
+    font-size: 16px;
+    background-color: var(--bg-tertiary);
+    color: var(--text-primary);
+}
+
+.search__input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+}
+
+.search__btn {
+    width: 100%;
+}
+
+/* Секция преимуществ */
+.features {
+    padding: 60px 0;
+    background-color: var(--bg-primary);
+}
+
+.features__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card__icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.feature-card__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.feature-card__text {
+    color: var(--text-secondary);
+}
+
+/* Секция популярных игр */
+.popular {
+    padding: 60px 0;
+    background-color: var(--bg-secondary);
+}
+
+/* Партнёры */
+.partners {
+    padding: 60px 0;
+    background-color: var(--bg-primary);
+}
+
+.partners__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.partner-card {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s;
+}
+
+.partner-card:hover {
+    transform: scale(1.05);
+}
+
+.partner-card__logo {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 768px) {
+    .search__form {
+        flex-direction: row;
+    }
+    
+    .search__input {
+        flex: 1;
+    }
+    
+    .search__btn {
+        width: auto;
+    }
+    
+    .features__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .partners__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (min-width: 1200px) {
+    .features__grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

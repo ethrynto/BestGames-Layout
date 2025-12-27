@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BestGames - Маркетплейс компьютерных игр</title>
+    <link rel="stylesheet" href="/styles/index.css">
+</head>
+<body class="theme-dark">
+    
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <!-- Логотип -->
+                <a href="index.html" class="header__logo">
+                    <img src="/images/icons/logo.svg" alt="">
+                    <span class="header__logo-text">BestGames</span>
+                </a>
+
+                <!-- Навигация десктоп -->
+                <nav class="nav nav--desktop">
+                    <a href="#search" class="nav__link">Поиск</a>
+                    <a href="login.html" class="nav__link">Войти</a>
+                    <a href="profile.html" class="nav__link">Личный кабинет</a>
+                    <a href="catalog.html" class="nav__link">Каталог игр</a>
+                </nav>
+
+                <!-- Кнопка бургер-меню -->
+                <button class="burger" id="burgerBtn">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Секция слайдера новинок -->
+    <section class="hero">
+        <div class="slider">
+            <div class="slider__track" id="sliderTrack">
+                <div class="slider__slide slider__slide--active">
+                    <img src="https://www.cyberpunk.net/build/images/social-thumbnail-en-ddcf4d23.jpg" alt="Cyberpunk 2088" class="slider__image">
+                    <div class="slider__content">
+                        <div class="container">
+                            <h2 class="slider__title">Cyberpunk 2088</h2>
+                            <p class="slider__price">2499 ₽</p>
+                            <a href="catalog.html" class="btn btn--primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider__btn slider__btn--prev" id="prevBtn">‹</button>
+            <button class="slider__btn slider__btn--next" id="nextBtn">›</button>
+
+            <div class="slider__indicators" id="indicators">
+                <span class="slider__indicator slider__indicator--active" data-slide="0"></span>
+                <span class="slider__indicator" data-slide="1"></span>
+                <span class="slider__indicator" data-slide="2"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция быстрого поиска -->
+    <section class="search" id="search">
+        <div class="container">
+            <h2 class="section__title">Быстрый поиск по жанрам</h2>
+            <div class="search__form">
+                <input type="text" class="search__input" placeholder="Введите жанр игры..." list="genres">
+                <datalist id="genres">
+                    <option value="Экшен">
+                    <option value="РПГ">
+                    <option value="Шутер">
+                    <option value="Стратегия">
+                    <option value="MOBA">
+                    <option value="Симулятор">
+                </datalist>
+                <button class="btn btn--primary search__btn">Найти</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция преимуществ -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section__title">Почему выбирают нас</h2>
+            <div class="features__grid">
+                <div class="feature-card">
+                    <div class="feature-card__icon">💰</div>
+                    <h3 class="feature-card__title">Привлекательные цены</h3>
+                    <p class="feature-card__text">Лучшие предложения на рынке</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">🎁</div>
+                    <h3 class="feature-card__title">Ежемесячные акции</h3>
+                    <p class="feature-card__text">Скидки и специальные предложения</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">🎧</div>
+                    <h3 class="feature-card__title">Круглосуточная поддержка</h3>
+                    <p class="feature-card__text">Помощь 24/7</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-card__icon">⚡</div>
+                    <h3 class="feature-card__title">Быстрая покупка</h3>
+                    <p class="feature-card__text">Моментальная доставка ключей</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция популярных игр -->
+    <section class="popular">
+        <div class="container">
+            <h2 class="section__title">Популярные игры</h2>
+            <div class="games-grid">
+                <div class="game-card">
+                    <img src="/images/backgrounds/apex-background.jpg" alt="Apex Legends" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Apex Legends</h3>
+                        <p class="game-card__genre">Жанр: Шутер</p>
+                        <p class="game-card__developer">Respawn Entertainment</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">Бесплатно</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="/images/backgrounds/dota2-background.jpg" alt="Dota 2" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Dota 2</h3>
+                        <p class="game-card__genre">Жанр: MOBA</p>
+                        <p class="game-card__developer">Valve Corporation</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">Бесплатно</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="/images/backgrounds/csgo-background.jpg" alt="CS:GO" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Counter-Strike: GO</h3>
+                        <p class="game-card__genre">Жанр: Шутер</p>
+                        <p class="game-card__developer">Valve Corporation</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">Бесплатно</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="/images/backgrounds/gta5-background.jpg" alt="GTA V" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Grand Theft Auto V</h3>
+                        <p class="game-card__genre">Жанр: Экшен</p>
+                        <p class="game-card__developer">Rockstar Games</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">1499 ₽</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="/images/backgrounds/minecraft-background.jpg" alt="Minecraft" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Minecraft</h3>
+                        <p class="game-card__genre">Жанр: Песочница</p>
+                        <p class="game-card__developer">Mojang Studios</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">799 ₽</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-card">
+                    <img src="/images/backgrounds/valorant-background.jpg" alt="Valorant" class="game-card__image">
+                    <div class="game-card__content">
+                        <h3 class="game-card__title">Valorant</h3>
+                        <p class="game-card__genre">Жанр: Шутер</p>
+                        <p class="game-card__developer">Riot Games</p>
+                        <div class="game-card__rating">
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star star--filled">★</span>
+                            <span class="star">★</span>
+                        </div>
+                        <div class="game-card__footer">
+                            <span class="game-card__price">Бесплатно</span>
+                            <a href="catalog.html" class="btn btn--secondary">В каталог</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция партнёров -->
+    <section class="partners">
+        <div class="container">
+            <h2 class="section__title">Наши партнёры</h2>
+            <div class="partners__grid">
+                <div class="partner-card">
+                    <img src="/images/icons/steam-logo.svg" alt="Steam" class="partner-card__logo">
+                </div>
+                <div class="partner-card">
+                    <img src="/images/icons/epic-games-logo.svg" alt="Epic Games" class="partner-card__logo">
+                </div>
+                <div class="partner-card">
+                    <img src="/images/icons/gog-logo.svg" alt="GOG" class="partner-card__logo">
+                </div>
+                <div class="partner-card">
+                    <img src="/images/icons/origin-logo.svg" alt="Origin" class="partner-card__logo">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <!-- Контакты -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Контакты</h3>
+                    <p class="footer__text">Телефон: 8-800-999-55-99</p>
+                    <p class="footer__text">E-mail: best@games.ru</p>
+                </div>
+
+                <!-- Информация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Информация</h3>
+                    <a href="#" class="footer__link">Клиентам</a>
+                    <a href="#" class="footer__link">Партнерам</a>
+                    <a href="#" class="footer__link">О нас</a>
+                    <a href="#" class="footer__link">Контакты</a>
+                </div>
+
+                <!-- Навигация -->
+                <div class="footer__column">
+                    <h3 class="footer__title">Навигация по сайту</h3>
+                    <a href="index.html" class="footer__link">Главная</a>
+                    <a href="register.html" class="footer__link">Регистрация</a>
+                    <a href="login.html" class="footer__link">Авторизация</a>
+                    <a href="profile.html" class="footer__link">Личный кабинет</a>
+                    <a href="#search" class="footer__link">Поиск</a>
+                </div>
+            </div>
+            <div class="footer__copyright">
+                <p>&copy; 2025 BestGames. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
